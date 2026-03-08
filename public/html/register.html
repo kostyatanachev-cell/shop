@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/auth.css">
+    <link rel="stylesheet" href="/css/theme.css">
+    <title>Регистрация | DarkShop</title>
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-box">
+            <h1>Регистрация</h1>
+            <div class="input-group">
+                <input type="text" id="register-name" placeholder="Введите логин">
+                <input type="tel" id="register-phone" placeholder="Введите номер телефона">
+                <input type="email" id="register-email" placeholder="Введите свою почту">
+                <input type="password" id="register-password" placeholder="Введите пароль">
+                <input type="password" id="register-confirm" placeholder="Повторите пароль">
+            </div>
+            <div class="button-group">
+                <button class="btn primary" onclick="register()">Зарегистрироваться</button>
+                <button class="btn secondary" onclick="location.href='/html/login.html'">Войти</button>
+                <button class="btn secondary" onclick="location.href='/catalog'">Назад</button>
+            </div>
+        </div>
+    </div>
+    <div class="message" id="message"></div>
+    <script src="/js/theme.js"></script>
+    <script src="/js/auth.js"></script>
+</body>
+</html>

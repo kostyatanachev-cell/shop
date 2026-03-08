@@ -1,0 +1,115 @@
+/* public/css/profile.css */
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.header h1 {
+    color: var(--text-color);
+    margin: 0;
+}
+
+.profile-content {
+    background: var(--card-bg);
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+    padding: 30px;
+    border: 1px solid var(--border-color);
+}
+
+.user-info {
+    text-align: center;
+}
+
+.user-info h2 {
+    color: var(--text-color);
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+.user-info p {
+    font-size: 16px;
+    color: var(--text-color);
+    margin: 15px 0;
+    padding: 15px;
+    background: var(--input-bg);
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    text-align: left;
+}
+
+.user-info p strong {
+    color: var(--button-bg);
+    margin-right: 10px;
+    min-width: 80px;
+    display: inline-block;
+}
+
+.btn {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin: 10px;
+}
+
+.btn.primary {
+    background: var(--button-bg);
+    color: white;
+}
+
+.btn.primary:hover {
+    background: var(--button-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+
+.btn.secondary {
+    background: transparent;
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+}
+
+.btn.secondary:hover {
+    background: var(--input-bg);
+    border-color: var(--button-bg);
+}
+
+/* Адаптивность */
+@media (max-width: 480px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .profile-content {
+        padding: 20px;
+    }
+    
+    .user-info p {
+        font-size: 14px;
+    }
+    
+    .user-info p strong {
+        min-width: 60px;
+    }
+    
+    .btn {
+        width: 100%;
+        margin: 10px 0;
+    }
+}

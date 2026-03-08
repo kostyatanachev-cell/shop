@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/catalog.css">
+    <link rel="stylesheet" href="/css/theme.css">
+    <title>Каталог | DarkShop</title>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Каталог товаров</h1>
+            <!-- Кнопка переключения темы -->
+            <button id="theme-toggle" class="theme-btn">
+                <span class="theme-icon">🌙</span>
+                <span class="theme-text">Темная тема</span>
+            </button>
+        </div>
+        
+        <div class="find">
+            <input type="text" id="findProduct" placeholder="Поиск товаров...">
+            <button onclick="find()" class="button search-btn">
+                <img src="https://cdn-icons-png.flaticon.com/512/54/54481.png" alt="Поиск">
+            </button>
+            <div class="buttons">
+                <button onclick="clickProfil()" class="button profile-btn" id="profile-btn">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1077/1077114.png" alt="Профиль">
+                </button>
+                <button onclick="logout()" class="button logout-btn" id="logout-btn" style="display: none;">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1828/1828479.png" alt="Выйти">
+                </button>
+            </div>
+        </div>
+
+        <div class="catalog">
+            <!-- Товары будут загружены через JavaScript -->
+        </div>     
+        
+        <div class="message" id="message"></div>
+    </div>
+    
+    <script src="/js/theme.js"></script>
+    <script src="/js/scriptCatalog.js"></script>    
+</body>
+</html>

@@ -1,0 +1,32 @@
+Главная причина: Пустой файл products.js
+У вас был файл routes/products.js, но он был пустой. В Node.js это критическая ошибка.
+
+Что происходит, когда вы пишете в server.js:
+javascript
+const productRoutes = require('./routes/products');
+Node.js идет в папку routes, открывает файл products.js и пытается получить то, что этот файл экспортирует (отдает наружу).
+
+Если файл пустой:
+Файл ничего не экспортирует
+
+require() возвращает пустой объект или undefined
+
+Вы по сути пишете: app.use('/api/products', undefined)
+
+Express ожидает функцию (router), а получает undefined
+
+Отсюда ошибка: argument handler must be a function
+
+Так же нужно чтоб sql файл был в корневой папке чтоб бд была подключена 
+
+
+
+
+Зарегистрируйся: http://localhost:5000/html/register.html
+
+Войди: http://localhost:5000/html/login.html
+
+Проверь каталог: http://localhost:5000/catalog (должна появиться красная кнопка выхода)
+
+Проверь профиль: http://localhost:5000/profile
+npm install bcrypt

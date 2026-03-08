@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/profile.css">
+    <link rel="stylesheet" href="/css/theme.css">
+    <title>Профиль | DarkShop</title>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Профиль пользователя</h1>
+            <button id="theme-toggle" class="theme-btn">
+                <span class="theme-icon">🌙</span>
+                <span class="theme-text">Темная тема</span>
+            </button>
+        </div>
+        
+        <div class="profile-content" id="profile-content">
+            <div class="user-info" id="user-info" style="display: none;">
+                <h2>Добро пожаловать, <span id="user-name"></span>!</h2>
+                <p><strong>Email:</strong> <span id="user-email"></span></p>
+                <p><strong>Телефон:</strong> <span id="user-phone"></span></p>
+                <button onclick="logout()" class="btn primary">Выйти</button>
+                <button onclick="location.href='/catalog'" class="btn secondary">В каталог</button>
+            </div>
+        </div>
+        
+        <div class="message" id="message"></div>
+    </div>
+    
+    <script src="/js/theme.js"></script>
+    <script src="/js/scriptProfile.js"></script>
+</body>
+</html>
+
+<!-- style="display: none;": Самая важная деталь. Этот атрибут скрывает блок при загрузке страницы. Пользователь не увидит приветствие, пока не введет логин и пароль. -->
+<!-- <span> — это как маркер, которым ты помечаешь слово или фразу прямо внутри строки. -->
+<!-- <span> — это «невидимый» строчный контейнер. Сам по себе он ничего не делает и никак не меняет внешний вид текста, пока ты не применишь к нему стили (CSS) или не обратишься к нему через код (JavaScript). -->
+
+
